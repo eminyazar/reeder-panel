@@ -1,4 +1,4 @@
-const API_URL = 'https://reps-saxophone-bootleg.ngrok-free.dev';
+const API_URL = process.env.NEXT_PUBLIC_API_URL;
 
 export async function login(username, password) {
     const response = await fetch(`${API_URL}/auth/login`, {
