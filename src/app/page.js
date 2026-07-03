@@ -7,8 +7,8 @@ import { login } from "@/lib/api";
 export default function LoginPage() {
   const router = useRouter();
 
-  const [username, setUsername] = useState("demo");
-  const [password, setPassword] = useState("Demo1234!");
+  const [username, setUsername] = useState("");
+  const [password, setPassword] = useState("");
   
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
